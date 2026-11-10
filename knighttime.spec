@@ -6,7 +6,7 @@
 
 Summary: Library for scheduling the dark-light cycle
 Name: knighttime
-Version: 6.8.2
+Version: 6.8.3
 Release: %{?git:0.%{git}.}1
 URL: https://kde.org/
 License: GPL
